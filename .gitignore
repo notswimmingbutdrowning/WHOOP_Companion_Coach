@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+*.iml
+build/
+local.properties
+app/build/
+
+# Local design/export scratch files.
+audio-previews/
+/correct.mp3
+/faster.mp3
+/slow.mp3
+/whoop_aurora.png
